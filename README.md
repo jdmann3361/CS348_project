@@ -4,6 +4,13 @@
 
 This project is a full-stack lab equipment checkout system for managing equipment across university departments and categories. It provides a React interface and a Spring Boot REST API backed by SQLite, allowing the registration of users and equipment, creating reservations, and tracking inventory. The application also includes filtered checkout reports and stock updates that keep the available quantity synchronized with active reservations and returns.
 
+## Execution
+
+1. Run: .\mvnw spring-boot:run
+2. In a different terminal, navigate to .\frontend\
+3. Run: npm start
+
+
 ## Tables and keys
 
 ### `departments`
